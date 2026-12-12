@@ -1,5 +1,25 @@
 [
   {
+    "id": "ween-studios-website",
+    "title": "Ween Studios Website",
+    "description": {
+      "en": "The official company profile for Ween Studios, my Roblox studio, live at weenstudios.site. Every game, visit count and live player number is pulled from the Roblox API across four communities, so the site updates itself whenever a new game is published.\n\nBuilt with Next.js 16 and TypeScript, designed like a game HUD (boot screen, achievement toasts, stat bars) with GSAP animation. Peak CCU records are stored in Upstash Redis and raised automatically when live players beat them. Deployed on Vercel with a custom domain on Cloudflare DNS, security headers, bot protection and a secret-protected cron endpoint, all on free tiers.",
+      "id": "Website company profile resmi Ween Studios, studio Roblox saya, yang live di weenstudios.site. Semua game, jumlah kunjungan, dan pemain online diambil langsung dari API Roblox di empat komunitas, sehingga website memperbarui dirinya sendiri setiap kali ada game baru yang dipublish.\n\nDibangun dengan Next.js 16 dan TypeScript, didesain seperti HUD game (layar loading, notifikasi achievement, stat bar) dengan animasi GSAP. Rekor Peak CCU disimpan di Upstash Redis dan naik otomatis saat jumlah pemain online memecahkan rekor. Di-deploy di Vercel dengan domain kustom melalui DNS Cloudflare, security header, bot protection, dan endpoint cron yang dilindungi secret, semuanya di paket gratis."
+    },
+    "tech": ["Next.js", "TypeScript", "React", "GSAP", "Upstash Redis", "Vercel"],
+    "category": "Web / Full Stack",
+    "github_url": null,
+    "live_url": "https://www.weenstudios.site",
+    "image": "/images/WeenWebHome.webp",
+    "gallery": [
+      "/images/WeenWebHome.webp",
+      "/images/WeenWebPortfolio.webp",
+      "/images/WeenWebAllGames.webp",
+      "/images/WeenWebServices.webp",
+      "/images/WeenWebMobile.webp"
+    ]
+  },
+  {
     "id": "moneytracker",
     "title": "MoneyTrack",
     "description": {
@@ -108,12 +128,17 @@
     "id": "ween-studios",
     "title": "Roblox Games (Ween Studios)",
     "description": {
-      "en": "Led development and 3D design for Roblox games achieving over 1.9M+ total visits. Implemented Lua scripting and game monetization strategies.",
-      "id": "Memimpin pengembangan dan desain 3D untuk permainan Roblox yang mencapai lebih dari 1,9 Juta total kunjungan. Mengimplementasikan skrip Lua dan strategi monetisasi permainan."
+      "en": "15 original Roblox games designed, scripted and published solo under Ween Studios, reaching 7.5M+ total visits and 82K+ community members across four Roblox communities.\n\nHighlights: Mount Isenhold (1.9M+ visits, peak 8,000 CCU), Throw A Spear For Fish (870K+ visits, peak 5,300 CCU within its first month), Zepeto Outfits Indo (1.2M+ visits) and Zepeto Outfits (1M+ visits). Built with Luau in Roblox Studio, including DataStore progression, monetization (gamepasses, developer products) and continuous live operations.",
+      "id": "15 game Roblox orisinal yang saya desain, script, dan publish sendiri di bawah Ween Studios, mencapai lebih dari 7,5 juta total kunjungan dan 82 ribu+ anggota komunitas di empat komunitas Roblox.\n\nSorotan: Mount Isenhold (1,9 juta+ kunjungan, puncak 8.000 CCU), Throw A Spear For Fish (870 ribu+ kunjungan, puncak 5.300 CCU dalam bulan pertamanya), Zepeto Outfits Indo (1,2 juta+ kunjungan), dan Zepeto Outfits (1 juta+ kunjungan). Dibangun dengan Luau di Roblox Studio, termasuk progres pemain dengan DataStore, monetisasi (gamepass, developer product), dan live operations berkelanjutan."
     },
-    "tech": ["Lua", "Roblox Studio", "3D Design"],
+    "tech": ["Luau", "Roblox Studio", "DataStore", "3D Design"],
     "category": "Game Dev",
     "github_url": null,
-    "image": "/images/WeenStudios.png"
+    "live_url": "https://www.weenstudios.site/games",
+    "image": "/images/WeenStudios.png",
+    "gallery": [
+      "/images/WeenStudios.png",
+      "/images/WeenWebAllGames.webp"
+    ]
   }
 ]

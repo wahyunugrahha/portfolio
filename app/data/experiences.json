@@ -29,25 +29,27 @@
     "role": "Roblox Game Developer (Self-Employed)",
     "period": "Aug 2025 - Present",
     "location": "WFA",
-    "tech": ["Roblox Studio", "Luau", "DataStore", "UI/UX"],
+    "tech": ["Roblox Studio", "Luau", "DataStore", "UI/UX", "Next.js", "TypeScript"],
     "description": {
       "en": [
-        "Engineered and launched three original Roblox games end-to-end as a solo developer, architecting gameplay systems, mechanics, and client-server structures using Roblox Studio (Advanced) and Luau.",
-        "Achieved significant growth milestones: the first game reached 200K+ visits, the second 250K+ visits (peak 1,500 concurrents), and the third surpassed 1.5M+ visits with 500+ average daily players (peak 7,000).",
+        "Engineered and launched 15 original Roblox games end-to-end as a solo developer across four communities (WeenStudios, Ween Universe, Ween Goods and Zepeto Community), architecting gameplay systems, mechanics and client-server structures using Roblox Studio (Advanced) and Luau.",
+        "Reached 7.5M+ total visits and 82K+ community members. Top titles: Mount Isenhold (1.9M+ visits, peak 8,000 concurrent players), Throw A Spear For Fish (870K+ visits, peak 5,300 concurrents within its first month), Zepeto Outfits Indo (1.2M+ visits) and Zepeto Outfits (1M+ visits).",
         "Built and managed core game systems including secure DataStore integration, inventory management, player progression, and robust quest/reward mechanics.",
         "Designed and integrated end-to-end monetization architectures (Shop, Gamepasses, and Developer Products) aligned with Roblox API standards to maximize player retention and conversion.",
         "Developed modern, clean UI/UX designs (utilizing glassmorphism aesthetics) and integrated 3D models, animations, and audio to enhance player immersion.",
         "Proactively performed debugging, balancing, and advanced performance tuning, utilizing StreamingEnabled to guarantee stable framerates and optimal user experience.",
-        "Managed full live operations, handling deployment, publishing, and continuous post-release maintenance while iterating on gameplay based on player data and feedback."
+        "Managed full live operations, handling deployment, publishing, and continuous post-release maintenance while iterating on gameplay based on player data and feedback.",
+        "Built and deployed the studio's company website (Next.js, TypeScript, Vercel) that pulls every game and live player count from the Roblox API, records peak CCU automatically in Upstash Redis, and runs on a custom domain with security headers and bot protection."
       ],
       "id": [
-        "Merekayasa dan meluncurkan tiga game Roblox orisinal dari awal hingga akhir sebagai pengembang solo, merancang sistem gameplay, mekanik, dan struktur klien-server menggunakan Roblox Studio (Lanjutan) dan Luau.",
-        "Mencapai tonggak pertumbuhan yang signifikan: game pertama mencapai lebih dari 200 ribu kunjungan, kedua lebih dari 250 ribu kunjungan (puncak 1.500 pemain bersamaan), dan ketiga melampaui 1,5 juta kunjungan dengan rata-rata 500+ pemain harian (puncak 7.000).",
+        "Merekayasa dan meluncurkan 15 game Roblox orisinal dari awal hingga akhir sebagai pengembang solo di empat komunitas (WeenStudios, Ween Universe, Ween Goods, dan Zepeto Community), merancang sistem gameplay, mekanik, dan struktur klien-server menggunakan Roblox Studio (Lanjutan) dan Luau.",
+        "Mencapai lebih dari 7,5 juta total kunjungan dan 82 ribu+ anggota komunitas. Game teratas: Mount Isenhold (1,9 juta+ kunjungan, puncak 8.000 pemain bersamaan), Throw A Spear For Fish (870 ribu+ kunjungan, puncak 5.300 pemain bersamaan dalam bulan pertamanya), Zepeto Outfits Indo (1,2 juta+ kunjungan), dan Zepeto Outfits (1 juta+ kunjungan).",
         "Membangun dan mengelola sistem game inti termasuk integrasi DataStore yang aman, manajemen inventaris, perkembangan pemain, dan mekanik misi/hadiah yang kuat.",
         "Merancang dan mengintegrasikan arsitektur monetisasi (Toko, Gamepass, dan Produk Pengembang) yang selaras dengan standar API Roblox untuk memaksimalkan retensi dan konversi pemain.",
         "Mengembangkan desain UI/UX yang modern dan bersih (memanfaatkan estetika glassmorphism) dan mengintegrasikan model 3D, animasi, dan audio untuk meningkatkan pencelupan pemain.",
         "Secara proaktif melakukan debugging, penyeimbangan, dan penyetelan kinerja tingkat lanjut, memanfaatkan StreamingEnabled untuk menjamin framerate yang stabil dan pengalaman pengguna yang optimal.",
-        "Mengelola operasi langsung secara penuh, menangani penyebaran, penerbitan, dan pemeliharaan pasca-rilis berkelanjutan sambil mengulangi gameplay berdasarkan data dan umpan balik pemain."
+        "Mengelola operasi langsung secara penuh, menangani penyebaran, penerbitan, dan pemeliharaan pasca-rilis berkelanjutan sambil mengulangi gameplay berdasarkan data dan umpan balik pemain.",
+        "Membangun dan men-deploy website company profile studio (Next.js, TypeScript, Vercel) yang mengambil semua game dan jumlah pemain online langsung dari API Roblox, mencatat peak CCU otomatis di Upstash Redis, serta berjalan di domain kustom dengan security header dan bot protection."
       ]
     }
   }
