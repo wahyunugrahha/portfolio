@@ -14,7 +14,6 @@
     "gallery": [
       "/images/WeenWebHome.webp",
       "/images/WeenWebPortfolio.webp",
-      "/images/WeenWebAllGames.webp",
       "/images/WeenWebServices.webp",
       "/images/WeenWebMobile.webp"
     ]
@@ -128,8 +127,8 @@
     "id": "ween-studios",
     "title": "Roblox Games (Ween Studios)",
     "description": {
-      "en": "15 original Roblox games designed, scripted and published solo under Ween Studios, reaching 7.5M+ total visits and 82K+ community members across its Roblox communities.\n\nHighlights: Mount Isenhold (1.9M+ visits, peak 8,000 CCU), Throw A Spear For Fish (870K+ visits, peak 5,300 CCU within its first month), Zepeto Outfits Indo (1.2M+ visits) and Zepeto Outfits (1M+ visits). Built with Luau in Roblox Studio, including DataStore progression, monetization (gamepasses, developer products) and continuous live operations.",
-      "id": "15 game Roblox orisinal yang saya desain, script, dan publish sendiri di bawah Ween Studios, mencapai lebih dari 7,5 juta total kunjungan dan 82 ribu+ anggota komunitas di komunitas Roblox-nya.\n\nSorotan: Mount Isenhold (1,9 juta+ kunjungan, puncak 8.000 CCU), Throw A Spear For Fish (870 ribu+ kunjungan, puncak 5.300 CCU dalam bulan pertamanya), Zepeto Outfits Indo (1,2 juta+ kunjungan), dan Zepeto Outfits (1 juta+ kunjungan). Dibangun dengan Luau di Roblox Studio, termasuk progres pemain dengan DataStore, monetisasi (gamepass, developer product), dan live operations berkelanjutan."
+      "en": "15 original Roblox games designed, scripted and published solo under Ween Studios, reaching 7.5M+ total visits and 82K+ community members across its Roblox communities.\n\nHighlights: Mount Isenhold (1.9M+ visits, peak 8,000 CCU), Throw A Spear For Fish (870K+ visits, peak 5,300 CCU within its first month), Mount Pesagi (690K+ visits, peak 1,000 CCU) and Diceopoly (490K+ visits, peak 1,200 CCU). Built with Luau in Roblox Studio, including DataStore progression, monetization (gamepasses, developer products) and continuous live operations.",
+      "id": "15 game Roblox orisinal yang saya desain, script, dan publish sendiri di bawah Ween Studios, mencapai lebih dari 7,5 juta total kunjungan dan 82 ribu+ anggota komunitas di komunitas Roblox-nya.\n\nSorotan: Mount Isenhold (1,9 juta+ kunjungan, puncak 8.000 CCU), Throw A Spear For Fish (870 ribu+ kunjungan, puncak 5.300 CCU dalam bulan pertamanya), Mount Pesagi (690 ribu+ kunjungan, puncak 1.000 CCU), dan Diceopoly (490 ribu+ kunjungan, puncak 1.200 CCU). Dibangun dengan Luau di Roblox Studio, termasuk progres pemain dengan DataStore, monetisasi (gamepass, developer product), dan live operations berkelanjutan."
     },
     "tech": ["Luau", "Roblox Studio", "DataStore", "3D Design"],
     "category": "Game Dev",
@@ -138,7 +137,7 @@
     "image": "/images/WeenStudios.png",
     "gallery": [
       "/images/WeenStudios.png",
-      "/images/WeenWebAllGames.webp"
+      "/images/WeenWebPortfolio.webp"
     ]
   }
 ]
