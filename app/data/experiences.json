@@ -32,7 +32,7 @@
     "tech": ["Roblox Studio", "Luau", "DataStore", "UI/UX", "Next.js", "TypeScript"],
     "description": {
       "en": [
-        "Engineered and launched 15 original Roblox games end-to-end as a solo developer across four communities (WeenStudios, Ween Universe, Ween Goods and Zepeto Community), architecting gameplay systems, mechanics and client-server structures using Roblox Studio (Advanced) and Luau.",
+        "Engineered and launched 15 original Roblox games end-to-end as a solo developer across the WeenStudios, Ween Universe and Ween Goods communities, architecting gameplay systems, mechanics and client-server structures using Roblox Studio (Advanced) and Luau.",
         "Reached 7.5M+ total visits and 82K+ community members. Top titles: Mount Isenhold (1.9M+ visits, peak 8,000 concurrent players), Throw A Spear For Fish (870K+ visits, peak 5,300 concurrents within its first month), Zepeto Outfits Indo (1.2M+ visits) and Zepeto Outfits (1M+ visits).",
         "Built and managed core game systems including secure DataStore integration, inventory management, player progression, and robust quest/reward mechanics.",
         "Designed and integrated end-to-end monetization architectures (Shop, Gamepasses, and Developer Products) aligned with Roblox API standards to maximize player retention and conversion.",
@@ -42,7 +42,7 @@
         "Built and deployed the studio's company website (Next.js, TypeScript, Vercel) that pulls every game and live player count from the Roblox API, records peak CCU automatically in Upstash Redis, and runs on a custom domain with security headers and bot protection."
       ],
       "id": [
-        "Merekayasa dan meluncurkan 15 game Roblox orisinal dari awal hingga akhir sebagai pengembang solo di empat komunitas (WeenStudios, Ween Universe, Ween Goods, dan Zepeto Community), merancang sistem gameplay, mekanik, dan struktur klien-server menggunakan Roblox Studio (Lanjutan) dan Luau.",
+        "Merekayasa dan meluncurkan 15 game Roblox orisinal dari awal hingga akhir sebagai pengembang solo di komunitas WeenStudios, Ween Universe, dan Ween Goods, merancang sistem gameplay, mekanik, dan struktur klien-server menggunakan Roblox Studio (Lanjutan) dan Luau.",
         "Mencapai lebih dari 7,5 juta total kunjungan dan 82 ribu+ anggota komunitas. Game teratas: Mount Isenhold (1,9 juta+ kunjungan, puncak 8.000 pemain bersamaan), Throw A Spear For Fish (870 ribu+ kunjungan, puncak 5.300 pemain bersamaan dalam bulan pertamanya), Zepeto Outfits Indo (1,2 juta+ kunjungan), dan Zepeto Outfits (1 juta+ kunjungan).",
         "Membangun dan mengelola sistem game inti termasuk integrasi DataStore yang aman, manajemen inventaris, perkembangan pemain, dan mekanik misi/hadiah yang kuat.",
         "Merancang dan mengintegrasikan arsitektur monetisasi (Toko, Gamepass, dan Produk Pengembang) yang selaras dengan standar API Roblox untuk memaksimalkan retensi dan konversi pemain.",
